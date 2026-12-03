@@ -249,3 +249,9 @@ Settings you will probably want to change for your own area:
 - Stacks that cross the 180° meridian are handled, with longitudes written as 0–360°.
 - Run the same command again after an interruption or a failure: only missing
   files are processed.
+
+---
+
+## License
+
+[MIT](LICENSE)

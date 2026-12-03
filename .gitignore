@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.part
+hyp3/
+*_cut_WGS84/
+*.zip
+*.h5
